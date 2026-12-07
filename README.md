@@ -1,2 +1,3 @@
 # oktakit-lite
-tiny text utilities
+
+Tiny text utilities used by the test fixture suite.
